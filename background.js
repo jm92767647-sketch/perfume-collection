@@ -6,7 +6,18 @@
  const rgb=hex=>hex.match(/[0-9a-f]{2}/gi).map(v=>parseInt(v,16)/255);
  let current=[],transition=0;
  function apply(colors){current=colors;document.documentElement.style.setProperty('--void',`rgb(${colors[0].map(v=>Math.round(v*255)).join(' ')})`);renderer.setColors(colors);}
+ function fromRamp(stops){
+  const pts=stops.map(([at,c])=>[at,rgb(c)]);
+  return Array.from({length:65},(_,i)=>{
+   const t=i/64,hi=pts.findIndex(s=>s[0]>=t);
+   if(hi<=0)return [...pts[0][1]];
+   const [a,x]=pts[hi-1],[b,y]=pts[hi],k=(t-a)/(b-a),u=k*k*(3-2*k);
+   return x.map((v,c)=>v+(y[c]-v)*u);
+  });
+ }
  function toneMap(p){
+  // Recomputed 2026-11-26: each fragrance carries its own value/chroma ramp.
+  if(p.ramp)return fromRamp(p.ramp);
   const colors=p.palette.map(rgb),base=colors[0];
   const dark=(base[0]*.299+base[1]*.587+base[2]*.114)*255<122;
   const empty=rgb(p.emptyColor||(dark?'#090a0c':'#fcfcfa'));

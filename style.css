@@ -51,3 +51,79 @@ header,#details,.position,#navigation,#product-controls{text-shadow:0 1px 5px va
 .style-people{display:block;font-size:9px;line-height:1.22;font-weight:400;color:#626d66;margin-top:4px;overflow-wrap:anywhere;word-break:normal}
 @media(max-width:700px){.style-copy{right:3px}.style-people{font-size:6.5px;line-height:1.18;margin-top:3px}.is-citylike .style-name{font-size:clamp(7px,2vw,9px);white-space:nowrap}}
 
+
+/* ======================================================================
+   2026-11-26 — refined tone layer
+   Backgrounds, reading colours and the text entrance. Layout, bottle
+   sizing and the picker are untouched; only colour, depth and motion.
+   ====================================================================== */
+
+/* The recoloured film becomes atmosphere rather than pattern. */
+#background-canvas{filter:blur(22px);transform:scale(1.085);transform-origin:50% 46%}
+
+/* A pool of light under the bottle, so the glass separates from the ground. */
+#wash{z-index:4;background:radial-gradient(58% 54% at 41% 46%,#ffffff9e,#ffffff00 72%)}
+body.tone-dark #wash{background:radial-gradient(52% 50% at 41% 44%,#e8dcc01f,#00000000 72%)}
+
+/* Edge fall-off keeps the eye in the middle of the frame. */
+#atmosphere:after{content:'';position:absolute;inset:0;z-index:5;pointer-events:none;
+ background:radial-gradient(120% 98% at 46% 42%,#ffffff00 46%,#7a705c24 100%)}
+body.tone-dark #atmosphere:after{background:radial-gradient(112% 92% at 42% 40%,#00000000 34%,#05080bd4 100%)}
+
+/* A whisper of grain stops the large flat areas from banding. */
+#experience:after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.055;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+body.tone-dark #experience:after{opacity:.085;mix-blend-mode:soft-light}
+
+/* The halo behind the text is no longer needed now the ground is calm. */
+#details:before{display:none!important}
+header,#details,.position,#navigation,#product-controls{text-shadow:none}
+body.tone-dark :is(header,#details,.position,#navigation,#product-controls){text-shadow:0 1px 10px var(--text-halo,#0000006b)}
+
+/* Reading hierarchy: label, name, translation, rule, prose, accord, notes. */
+#details .brand{font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;line-height:1.6;margin:0 0 16px}
+#details h2{font-size:clamp(40px,4.3vw,74px);letter-spacing:-.045em;line-height:.98;margin:0 0 13px}
+#details .korean{font-size:11px;line-height:1.7;margin:0}
+#details .rule{display:block;width:64px;height:1px;margin:26px 0;background:color-mix(in srgb,var(--ink) 20%,transparent)}
+#details .description{font-size:12.5px;line-height:2.0;max-width:298px;margin:0}
+#details .accord{color:var(--accent);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;margin:24px 0 0}
+#details .notes{font-size:10.5px;line-height:1.95;max-width:298px;margin:12px 0 0}
+#details .edition{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;margin-top:22px;opacity:.7}
+
+/* The fragrance's own colour, used only where it carries meaning. */
+#season-label{color:var(--accent);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.95;transition:color 1.2s ease}
+#style-label{letter-spacing:.1em;text-transform:uppercase}
+#counter b{font-weight:500;color:var(--accent);transition:color 1.2s ease}
+.dot[aria-current=true]:after{background:var(--accent)}
+
+/* Entrance: the block assembles top to bottom instead of fading as one slab. */
+@keyframes tone-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+#details>*{animation:tone-rise .60s cubic-bezier(.16,.84,.44,1) both}
+#details .brand{animation-delay:0ms}
+#details h2{animation-delay:70ms}
+#details .korean{animation-delay:140ms}
+#details .rule{animation-delay:190ms}
+#details .description{animation-delay:250ms}
+#details .accord{animation-delay:320ms}
+#details .notes{animation-delay:380ms}
+#details .edition{animation-delay:440ms}
+#details.still>*{animation:none}
+
+@media(max-width:700px){
+ #background-canvas{filter:blur(16px);transform:scale(1.1)}
+ #wash{background:radial-gradient(62% 36% at 50% 30%,#ffffff9e,#ffffff00 74%)}
+ body.tone-dark #wash{background:radial-gradient(58% 34% at 50% 29%,#e8dcc01f,#00000000 74%)}
+ #atmosphere:after{background:radial-gradient(118% 86% at 50% 30%,#ffffff00 44%,#7a705c26 100%)}
+ body.tone-dark #atmosphere:after{background:radial-gradient(116% 84% at 50% 29%,#00000000 32%,#05080bd6 100%)}
+ #details .brand{font-size:8.5px;letter-spacing:.22em;margin-bottom:9px}
+ #details h2{font-size:clamp(28px,8.6vw,42px);margin-bottom:8px}
+ #details .korean{font-size:9.5px}
+ #details .rule{width:44px;margin:16px auto}
+ #details .description{font-size:11px;line-height:1.85;max-width:330px;margin:0 auto}
+ #details .accord{font-size:9px;margin-top:16px}
+ #details .notes{font-size:9.5px;max-width:100%;margin:10px auto 0}
+ #season-label{font-size:9.5px}
+ @keyframes tone-rise{from{opacity:0;transform:translateY(11px)}to{opacity:1;transform:none}}
+}
+
+@media(prefers-reduced-motion:reduce){#details>*{animation:none!important}#background-canvas{filter:blur(22px)}}
