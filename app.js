@@ -50,6 +50,7 @@
   root.setProperty('--ink',p.ink||(dark?'#fffaf1':'#28312e'));
   root.setProperty('--muted',p.muted||(dark?'#eee7df':'#434d47'));
   root.setProperty('--accent',p.accent||p.palette[1]||p.palette[0]);
+  root.setProperty('--accent2',p.accent2||p.accent||p.palette[1]||p.palette[0]);
   root.setProperty('--text-halo',dark?'#0000006b':'transparent');
   document.body.classList.toggle('tone-dark',!!dark);
   document.dispatchEvent(new CustomEvent('perfumechange',{detail:p}));
