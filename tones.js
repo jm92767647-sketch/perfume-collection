@@ -16,8 +16,8 @@ window.PERFUME_TONES = {
  'fig-infusion':        {dark:false,ink:"#2d3027",muted:"#707566",accent:"#4b702c",accent2:"#8e3351",ramp:[[0.0,"#e7ecdf"],[0.1,"#e7ecdf"],[0.24,"#dde4d0"],[0.4,"#dae2cc"],[0.52,"#99c270"],[0.62,"#b0486a"],[0.78,"#e3dccb"],[1.0,"#f8f9f7"]]},
  /* Awake               커피 — 크림빛 흰 포인트를 앞에, 그 뒤로 짙은 커피색이 넓게 */
  'awake':               {dark:false,ink:"#302b27",muted:"#756d66",accent:"#4a2a18",accent2:"#937239",ramp:[[0.0,"#ad8a6a"],[0.12,"#ad8a6a"],[0.3,"#a67e5c"],[0.4,"#fffdf6"],[0.52,"#4a2a18"],[0.66,"#4a2a18"],[0.82,"#e7dccb"],[1.0,"#f7f5f3"]]},
- /* Intoxicated         붉은 취기 — 포인트와 톤을 맞춘 테라코타 바탕에 금빛과 잎 초록 */
- 'intoxicated':         {dark:true,ink:"#f7f2ee",muted:"#e0c3b5",accent:"#e8c88e",accent2:"#9dbd52",ramp:[[0.0,"#a2604a"],[0.1,"#a2604a"],[0.24,"#9c5a45"],[0.38,"#985742"],[0.46,"#e3bd7e"],[0.58,"#86a53e"],[0.8,"#c98f6f"],[1.0,"#e8ddd2"]]},
+ /* Intoxicated         붉은 취기 — 와인빛 바탕에 톤을 맞춘 낮은 금빛과 잎 초록 */
+ 'intoxicated':         {dark:true,ink:"#f0efef",muted:"#c0a098",accent:"#c79a63",accent2:"#86a05a",ramp:[[0.0,"#733026"],[0.1,"#733026"],[0.24,"#6c2c23"],[0.38,"#682a21"],[0.46,"#a67743"],[0.58,"#5e7733"],[0.8,"#a4604a"],[1.0,"#e3dbcf"]]},
  /* Médie               오렌지 나무 — 껍질의 진주황을 넓게, 잎사귀 초록을 그 뒤에 */
  'medie':               {dark:false,ink:"#302a22",muted:"#756a5c",accent:"#c2510f",accent2:"#5c7a22",ramp:[[0.0,"#ecc69c"],[0.1,"#ecc69c"],[0.24,"#e8bb8a"],[0.36,"#e6b680"],[0.42,"#c2510f"],[0.52,"#c2510f"],[0.6,"#86a53e"],[0.78,"#e9bb94"],[0.9,"#f4e0c6"],[1.0,"#fbf3e9"]]},
  /* Martinique          피냐 콜라다 — 연한 파인애플 바탕에 잎의 초록과 짙은 주황이 반반 */
