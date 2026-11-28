@@ -18,26 +18,26 @@ window.PERFUME_TONES = {
  'awake':               {dark:false,ink:"#302b27",muted:"#756d66",accent:"#733d1f",accent2:"#937239",ramp:[[0.0,"#be9f83"],[0.12,"#be9f83"],[0.3,"#b8906e"],[0.52,"#704023"],[0.78,"#ece4d8"],[1.0,"#f7f5f3"]]},
  /* Intoxicated         모카와 시나몬 — 붉은 기가 도는 짙은 갈색, 바닐라로 풀림 */
  'intoxicated':         {dark:true,ink:"#f0efef",muted:"#aba19e",accent:"#d8907d",ramp:[[0.0,"#140908"],[0.3,"#301412"],[0.58,"#733026"],[0.84,"#ca8c4e"],[1.0,"#e3dbcf"]]},
- /* Médie               오렌지 나무 — 주황 바탕에 잔디빛 연두와 오렌지 껍질의 진주황 */
- 'medie':               {dark:false,ink:"#302a22",muted:"#756a5c",accent:"#c2510f",accent2:"#4e8c2a",ramp:[[0.0,"#ecc69c"],[0.1,"#ecc69c"],[0.24,"#e8bb8a"],[0.38,"#e6b680"],[0.46,"#7dc24a"],[0.58,"#c2510f"],[0.74,"#e9bb94"],[0.88,"#f4e0c6"],[1.0,"#fbf3e9"]]},
- /* Martinique          피냐 콜라다 — 맑은 하늘빛 바탕에 짙은 바다 파랑과 빛나는 거품의 흰빛 */
- 'martinique':          {dark:false,ink:"#262d33",muted:"#647078",accent:"#255f93",accent2:"#8d8a80",ramp:[[0.0,"#cfe1f2"],[0.12,"#cfe1f2"],[0.3,"#c3d9ee"],[0.46,"#2f6fa8"],[0.58,"#fffdf6"],[0.76,"#e4eef8"],[1.0,"#f6fafd"]]},
+ /* Médie               오렌지 나무 — 주황 바탕에 어울리는 잎사귀 초록과 껍질의 진주황 */
+ 'medie':               {dark:false,ink:"#302a22",muted:"#756a5c",accent:"#c2510f",accent2:"#5c7a22",ramp:[[0.0,"#ecc69c"],[0.1,"#ecc69c"],[0.24,"#e8bb8a"],[0.38,"#e6b680"],[0.46,"#86a53e"],[0.58,"#c2510f"],[0.74,"#e9bb94"],[0.88,"#f4e0c6"],[1.0,"#fbf3e9"]]},
+ /* Martinique          피냐 콜라다 — 하늘빛 바탕에 에메랄드 수색, 더 넓고 밝은 거품의 흰빛 */
+ 'martinique':          {dark:false,ink:"#1f3034",muted:"#5c7276",accent:"#13a28d",accent2:"#8d8a80",ramp:[[0.0,"#cfe1f2"],[0.12,"#cfe1f2"],[0.3,"#c5daef"],[0.4,"#4fe3c8"],[0.52,"#fffdf6"],[0.66,"#fffdf6"],[0.82,"#eaf3fb"],[1.0,"#f8fbfe"]]},
  /* Layton              청사과와 라벤더 — 땅거미의 인디고에 풋사과의 상큼한 초록, 바닐라의 금빛 */
  'layton':              {dark:false,ink:"#272930",muted:"#666a75",accent:"#2c3e84",accent2:"#4a752b",ramp:[[0.0,"#bdc3d3"],[0.12,"#bdc3d3"],[0.3,"#abb3c9"],[0.5,"#5e6da8"],[0.66,"#afd291"],[0.82,"#e1d8c1"],[1.0,"#f6f7f8"]]},
  /* Le Péché            검붉은 관능 — 와인빛 장미에 그을린 차콜이 포인트로 가라앉음 */
  'le-peche':            {dark:false,ink:"#302728",muted:"#756669",accent:"#80283a",accent2:"#3b3136",ramp:[[0.0,"#b5848c"],[0.12,"#b5848c"],[0.3,"#ae707a"],[0.52,"#933649"],[0.78,"#3b3136"],[1.0,"#e9e3e2"]]},
- /* Torino21            민트와 바질 — 채도를 낮춘 테니스볼 옐로그린 바탕, 초록·노랑·진초록 포인트 */
- 'torino21':            {dark:false,ink:"#23281a",muted:"#5f6650",accent:"#1f5c3a",accent2:"#2b7351",ramp:[[0.0,"#9aa05f"],[0.1,"#9aa05f"],[0.24,"#9ba263"],[0.4,"#a0a768"],[0.6,"#76c49d"],[0.72,"#1f5c3a"],[0.86,"#dfe3ad"],[1.0,"#eef2d6"]]},
- /* Imagination         흑차와 앰브록산 — 흰빛을 더 덜어낸 따뜻한 그레이지 바탕 */
- 'imagination':         {dark:false,ink:"#302c27",muted:"#756f66",accent:"#82502e",accent2:"#3b617d",ramp:[[0.0,"#cfc1ae"],[0.1,"#cfc1ae"],[0.24,"#c8b9a4"],[0.4,"#c4b49e"],[0.6,"#b88461"],[0.82,"#c4cdd4"],[1.0,"#efebe5"]]},
+ /* Torino21            민트와 바질 — 테니스볼 옐로그린(E3FF68) 바탕, 초록·노랑·진초록 포인트 */
+ 'torino21':            {dark:false,ink:"#23281a",muted:"#5f6650",accent:"#1f5c3a",accent2:"#2b7351",ramp:[[0.0,"#e3ff68"],[0.1,"#e3ff68"],[0.24,"#dcf861"],[0.4,"#d8f55c"],[0.6,"#76c49d"],[0.72,"#1f5c3a"],[0.86,"#e4ea9f"],[1.0,"#f1f7cf"]]},
+ /* Imagination         흑차와 앰브록산 — 그레이지 바탕에 테라코타와 하늘색이 함께 움직임 */
+ 'imagination':         {dark:false,ink:"#302c27",muted:"#756f66",accent:"#82502e",accent2:"#3b617d",ramp:[[0.0,"#cfc1ae"],[0.1,"#cfc1ae"],[0.24,"#c8b9a4"],[0.38,"#c4b49e"],[0.46,"#b88461"],[0.58,"#a9c6dd"],[0.76,"#ddd6cc"],[1.0,"#efebe5"]]},
  /* OUD silk mood       다마스크 로즈와 블루 캐모마일 — 분결 같은 연보라빛 회색 */
  'oud-silk-mood':       {dark:false,ink:"#30272b",muted:"#75666e",accent:"#7c4962",ramp:[[0.0,"#e8e3e6"],[0.1,"#e8e3e6"],[0.24,"#ded6da"],[0.4,"#dcd2d7"],[0.6,"#8fa2b7"],[0.82,"#e0d1d6"],[1.0,"#f8f7f8"]]},
  /* Herod               담뱃잎과 시나몬 — 깊은 자줏빛 어둠에서 담배의 금빛으로 */
  'herod':               {dark:true,ink:"#f0eff0",muted:"#ab9ea9",accent:"#d392ca",ramp:[[0.0,"#130912"],[0.3,"#2d152b"],[0.58,"#5f3057"],[0.84,"#c09854"],[1.0,"#dfd9cd"]]},
  /* Millésime Impérial  바다 — 소금기 어린 회청록, 아이리스와 금빛 우드 */
  'millesime-imperial':  {dark:false,ink:"#272e30",muted:"#667275",accent:"#2b6675",ramp:[[0.0,"#c2d2d6"],[0.12,"#c2d2d6"],[0.3,"#b0c6cc"],[0.52,"#64a3af"],[0.78,"#cbbb86"],[1.0,"#f5f7f7"]]},
- /* Colonia Essenza     수풀 — 짙은 숲 초록 옆에 빛나는 흰빛 포인트 */
- 'colonia-essenza':     {dark:false,ink:"#283027",muted:"#687566",accent:"#23692f",accent2:"#8d8c74",ramp:[[0.0,"#dde8db"],[0.1,"#dde8db"],[0.24,"#cfe0cc"],[0.38,"#cadec7"],[0.46,"#3ba04c"],[0.58,"#fffdf2"],[0.76,"#e2ebd6"],[1.0,"#f6f8f6"]]},
+ /* Colonia Essenza     수풀 — 세이지 바탕과 대비되는 숲 초록, 그 옆에 더 넓고 밝은 흰빛 */
+ 'colonia-essenza':     {dark:false,ink:"#20301f",muted:"#5d7059",accent:"#23692f",accent2:"#8d8c74",ramp:[[0.0,"#b4cbae"],[0.1,"#b4cbae"],[0.24,"#abc4a5"],[0.38,"#a6c0a0"],[0.46,"#3ba04c"],[0.58,"#ffffff"],[0.76,"#dcead6"],[1.0,"#f2f7f0"]]},
  /* Oud for Greatness   우드와 사프란 — 잉걸불 같은 주황, 라벤더의 차가운 연기 */
  'oud-for-greatness':   {dark:true,ink:"#f0f0ef",muted:"#aba59e",accent:"#dbad78",ramp:[[0.0,"#120d07"],[0.3,"#2f2010"],[0.58,"#774c22"],[0.84,"#7c668f"],[1.0,"#e2dacd"]]},
  /* Naxos               꿀과 담뱃잎 — 금빛 꿀 옆에 자연스럽게 어울리는 작은 플럼 */
