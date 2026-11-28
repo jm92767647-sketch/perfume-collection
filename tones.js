@@ -2,8 +2,8 @@
    Backgrounds, reading colours and the accents are chosen per fragrance and kept
    distinct from one another; the comment above each line is the reasoning. */
 window.PERFUME_TONES = {
- /* Osmanthus           금목서의 햇살 — 살구빛 금색 바탕에 그린 만다린의 연한 초록 결 */
- 'osmanthus':           {dark:false,ink:"#302c27",muted:"#756f66",accent:"#935e22",ramp:[[0.0,"#efe8df"],[0.1,"#efe8df"],[0.24,"#e8dece"],[0.4,"#e7dbc9"],[0.6,"#d5a56a"],[0.82,"#d7ddbd"],[1.0,"#faf9f7"]]},
+ /* Osmanthus           금목서의 햇살 — 햇빛의 금색과 주황이 반반, 끝에 만다린의 연한 초록 */
+ 'osmanthus':           {dark:false,ink:"#302c27",muted:"#756f66",accent:"#935e22",accent2:"#b35b14",ramp:[[0.0,"#efe8df"],[0.1,"#efe8df"],[0.24,"#e8dece"],[0.38,"#e7dbc9"],[0.46,"#f2c372"],[0.58,"#e8832c"],[0.82,"#d7ddbd"],[1.0,"#faf9f7"]]},
  /* 724                 알데하이드의 세탁된 흰빛 — 스틸 블루와 금빛이 나란히 함께 흐름 */
  '724':                 {dark:false,ink:"#272c30",muted:"#666f75",accent:"#28567e",accent2:"#a8862c",ramp:[[0.0,"#e7eaec"],[0.1,"#e7eaec"],[0.24,"#dadfe2"],[0.38,"#d6dbe0"],[0.46,"#84a9ca"],[0.58,"#f7dc8c"],[0.76,"#e6eaec"],[1.0,"#f8f9f9"]]},
  /* Lavande 31          라벤더의 몽환 — 연보라 바탕에 블루 바이올렛과 레드 바이올렛 두 포인트 */
@@ -14,14 +14,14 @@ window.PERFUME_TONES = {
  'pacific-chill':       {dark:false,ink:"#1e3032",muted:"#5c7577",accent:"#c2700f",accent2:"#c23a52",ramp:[[0.0,"#a6dbd6"],[0.1,"#a6dbd6"],[0.24,"#97d3ce"],[0.38,"#90d0cb"],[0.46,"#f3a93c"],[0.58,"#f4717f"],[0.74,"#a9ddd8"],[0.88,"#cfeae6"],[1.0,"#f3faf9"]]},
  /* Fig Infusion       무화과 — 잎사귀 초록 바탕에, 아주 조금 비치는 무화과 속살빛 */
  'fig-infusion':        {dark:false,ink:"#2d3027",muted:"#707566",accent:"#4b702c",accent2:"#8e3351",ramp:[[0.0,"#e7ecdf"],[0.1,"#e7ecdf"],[0.24,"#dde4d0"],[0.4,"#dae2cc"],[0.52,"#99c270"],[0.62,"#b0486a"],[0.78,"#e3dccb"],[1.0,"#f8f9f7"]]},
- /* Awake               카페라떼 — 에스프레소의 갈색이 우유 거품의 크림색으로 풀리는 자리 */
- 'awake':               {dark:false,ink:"#302b27",muted:"#756d66",accent:"#733d1f",accent2:"#937239",ramp:[[0.0,"#be9f83"],[0.12,"#be9f83"],[0.3,"#b8906e"],[0.4,"#704023"],[0.52,"#fffdf6"],[0.66,"#fffdf6"],[0.82,"#efe7db"],[1.0,"#f7f5f3"]]},
+ /* Awake               커피 — 크림빛 흰 포인트를 앞에, 그 뒤로 짙은 커피색이 넓게 */
+ 'awake':               {dark:false,ink:"#302b27",muted:"#756d66",accent:"#4a2a18",accent2:"#937239",ramp:[[0.0,"#be9f83"],[0.12,"#be9f83"],[0.3,"#b8906e"],[0.4,"#fffdf6"],[0.52,"#4a2a18"],[0.66,"#4a2a18"],[0.82,"#efe7db"],[1.0,"#f7f5f3"]]},
  /* Intoxicated         모카와 시나몬 — 붉은 기가 도는 짙은 갈색, 바닐라로 풀림 */
  'intoxicated':         {dark:true,ink:"#f0efef",muted:"#aba19e",accent:"#d8907d",ramp:[[0.0,"#140908"],[0.3,"#301412"],[0.58,"#733026"],[0.84,"#ca8c4e"],[1.0,"#e3dbcf"]]},
  /* Médie               오렌지 나무 — 껍질의 진주황을 넓게, 잎사귀 초록을 그 뒤에 */
  'medie':               {dark:false,ink:"#302a22",muted:"#756a5c",accent:"#c2510f",accent2:"#5c7a22",ramp:[[0.0,"#ecc69c"],[0.1,"#ecc69c"],[0.24,"#e8bb8a"],[0.36,"#e6b680"],[0.42,"#c2510f"],[0.52,"#c2510f"],[0.6,"#86a53e"],[0.78,"#e9bb94"],[0.9,"#f4e0c6"],[1.0,"#fbf3e9"]]},
- /* Martinique          피냐 콜라다 — 하늘빛 바탕에 에메랄드 수색과 은회색이 함께 */
- 'martinique':          {dark:false,ink:"#1f3034",muted:"#5c7276",accent:"#13a28d",accent2:"#7b848a",ramp:[[0.0,"#cfe1f2"],[0.12,"#cfe1f2"],[0.3,"#c5daef"],[0.4,"#4fe3c8"],[0.52,"#c8ced3"],[0.66,"#c8ced3"],[0.82,"#e4eaef"],[1.0,"#f8fbfe"]]},
+ /* Martinique          피냐 콜라다 — 연한 파인애플 바탕에 잎의 초록을 넓게, 짙은 주황을 적게 */
+ 'martinique':          {dark:false,ink:"#2e2f1f",muted:"#6e7055",accent:"#4b702c",accent2:"#9c3e0a",ramp:[[0.0,"#f0e3aa"],[0.12,"#f0e3aa"],[0.3,"#ecdd9c"],[0.42,"#99c270"],[0.54,"#99c270"],[0.64,"#9c3e0a"],[0.82,"#e8e3c6"],[1.0,"#f8f6ea"]]},
  /* Layton              청사과와 라벤더 — 땅거미의 인디고에 풋사과의 상큼한 초록, 바닐라의 금빛 */
  'layton':              {dark:false,ink:"#272930",muted:"#666a75",accent:"#2c3e84",accent2:"#4a752b",ramp:[[0.0,"#bdc3d3"],[0.12,"#bdc3d3"],[0.3,"#abb3c9"],[0.5,"#5e6da8"],[0.66,"#afd291"],[0.82,"#e1d8c1"],[1.0,"#f6f7f8"]]},
  /* Le Péché            검붉은 관능 — 와인빛 장미에 그을린 차콜이 포인트로 가라앉음 */
