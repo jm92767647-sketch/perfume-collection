@@ -12,8 +12,8 @@ window.PERFUME_TONES = {
  'oud-satin-mood':      {dark:true,ink:"#f0efef",muted:"#ab9ea1",accent:"#d98ea1",ramp:[[0.0,"#14080c"],[0.3,"#30121c"],[0.58,"#6f2a3b"],[0.84,"#bc8f5c"],[1.0,"#ded8ce"]]},
  /* Pacific Chill       멘톨의 서늘함 — 아쿠아 바탕에 망고와 수박이 같은 폭으로 */
  'pacific-chill':       {dark:false,ink:"#1e3032",muted:"#5c7577",accent:"#c2700f",accent2:"#c23a52",ramp:[[0.0,"#a6dbd6"],[0.1,"#a6dbd6"],[0.24,"#97d3ce"],[0.38,"#90d0cb"],[0.46,"#f3a93c"],[0.58,"#f4717f"],[0.74,"#a9ddd8"],[0.88,"#cfeae6"],[1.0,"#f3faf9"]]},
- /* Fig Infusion        무화과 — 우윳빛 연두 바탕, 홍차와 샌달우드의 모래빛 결 */
- 'fig-infusion':        {dark:false,ink:"#2d3027",muted:"#707566",accent:"#4b702c",ramp:[[0.0,"#e7ecdf"],[0.1,"#e7ecdf"],[0.24,"#dde4d0"],[0.4,"#dae2cc"],[0.6,"#99c270"],[0.82,"#dfd9c8"],[1.0,"#f8f9f7"]]},
+ /* Fig Infusion       무화과 — 잎사귀 초록 바탕에, 아주 조금 비치는 무화과 속살빛 */
+ 'fig-infusion':        {dark:false,ink:"#2d3027",muted:"#707566",accent:"#4b702c",accent2:"#8e3351",ramp:[[0.0,"#e7ecdf"],[0.1,"#e7ecdf"],[0.24,"#dde4d0"],[0.4,"#dae2cc"],[0.6,"#99c270"],[0.74,"#b0486a"],[0.88,"#e3dccb"],[1.0,"#f8f9f7"]]},
  /* Awake               카페라떼 — 에스프레소의 갈색이 우유 거품의 크림색으로 풀리는 자리 */
  'awake':               {dark:false,ink:"#302b27",muted:"#756d66",accent:"#733d1f",accent2:"#937239",ramp:[[0.0,"#be9f83"],[0.12,"#be9f83"],[0.3,"#b8906e"],[0.4,"#704023"],[0.52,"#fffdf6"],[0.66,"#fffdf6"],[0.82,"#efe7db"],[1.0,"#f7f5f3"]]},
  /* Intoxicated         모카와 시나몬 — 붉은 기가 도는 짙은 갈색, 바닐라로 풀림 */
