@@ -6,8 +6,8 @@ window.PERFUME_TONES = {
  'osmanthus':           {dark:false,ink:"#302c27",muted:"#756f66",accent:"#935e22",ramp:[[0.0,"#efe8df"],[0.1,"#efe8df"],[0.24,"#e8dece"],[0.4,"#e7dbc9"],[0.6,"#d5a56a"],[0.82,"#d7ddbd"],[1.0,"#faf9f7"]]},
  /* 724                 알데하이드의 세탁된 흰빛 — 차가운 화이트 바탕에 스틸 블루 결 */
  '724':                 {dark:false,ink:"#272c30",muted:"#666f75",accent:"#28567e",ramp:[[0.0,"#e7eaec"],[0.1,"#e7eaec"],[0.24,"#dadfe2"],[0.4,"#d6dbe0"],[0.6,"#84a9ca"],[0.82,"#d7dee2"],[1.0,"#f8f9f9"]]},
- /* Lavande 31          라벤더의 몽환 — 흰빛을 걷어내고 블루 바이올렛과 레드 바이올렛만 겹침 */
- 'lavande-31':          {dark:false,ink:"#2c2730",muted:"#6f6675",accent:"#63348c",accent2:"#9a4f8e",ramp:[[0.0,"#e3dbec"],[0.1,"#e3dbec"],[0.24,"#d7cae6"],[0.4,"#d2c3e4"],[0.6,"#9b75c7"],[0.82,"#b06fab"],[1.0,"#d9a9dd"]]},
+ /* Lavande 31          라벤더의 몽환 — 흰 바탕을 레드 바이올렛으로 채우고 블루 바이올렛이 결로 */
+ 'lavande-31':          {dark:false,ink:"#2b2130",muted:"#6b5f75",accent:"#63348c",accent2:"#9a4f8e",ramp:[[0.0,"#c094bb"],[0.1,"#c094bb"],[0.24,"#b887b5"],[0.4,"#b280b1"],[0.6,"#9b75c7"],[0.82,"#d6b3d6"],[1.0,"#e9d6e9"]]},
  /* OUD satin mood      장미와 우드 — 검정에 가까운 와인빛, 바이올렛에서 앰버로 */
  'oud-satin-mood':      {dark:true,ink:"#f0efef",muted:"#ab9ea1",accent:"#d98ea1",ramp:[[0.0,"#14080c"],[0.3,"#30121c"],[0.58,"#6f2a3b"],[0.84,"#bc8f5c"],[1.0,"#ded8ce"]]},
  /* Pacific Chill       멘톨의 서늘함 — 아쿠아가 주 바탕, 망고의 주황이 유일한 포인트 */
@@ -19,7 +19,7 @@ window.PERFUME_TONES = {
  /* Intoxicated         모카와 시나몬 — 붉은 기가 도는 짙은 갈색, 바닐라로 풀림 */
  'intoxicated':         {dark:true,ink:"#f0efef",muted:"#aba19e",accent:"#d8907d",ramp:[[0.0,"#140908"],[0.3,"#301412"],[0.58,"#733026"],[0.84,"#ca8c4e"],[1.0,"#e3dbcf"]]},
  /* Médie               오렌지 나무 — 수색보다 더 주황인 바탕에 잎의 초록과 자몽빛 자주 */
- 'medie':               {dark:false,ink:"#302a22",muted:"#756a5c",accent:"#b1551b",accent2:"#3c7a3c",ramp:[[0.0,"#ecc69c"],[0.1,"#ecc69c"],[0.24,"#e8bb8a"],[0.4,"#e6b680"],[0.56,"#6fa96f"],[0.72,"#c4617d"],[0.86,"#f0d6b8"],[1.0,"#fbf3e9"]]},
+ 'medie':               {dark:false,ink:"#302a22",muted:"#756a5c",accent:"#b1551b",accent2:"#3c7a3c",ramp:[[0.0,"#ecc69c"],[0.1,"#ecc69c"],[0.24,"#e8bb8a"],[0.38,"#e6b680"],[0.46,"#6fa96f"],[0.58,"#c4617d"],[0.74,"#e8b9a0"],[0.88,"#f2dcc2"],[1.0,"#fbf3e9"]]},
  /* Martinique          피냐 콜라다 — 맑은 하늘빛 바탕에 럼의 진주황과 사탕수수 잎의 초록 */
  'martinique':          {dark:false,ink:"#272c30",muted:"#667075",accent:"#835725",accent2:"#4d7632",ramp:[[0.0,"#cfe1f2"],[0.12,"#cfe1f2"],[0.3,"#c3d9ee"],[0.5,"#b08038"],[0.66,"#e2dba9"],[0.82,"#99b983"],[1.0,"#f3f8fc"]]},
  /* Layton              청사과와 라벤더 — 땅거미의 인디고에 풋사과의 상큼한 초록, 바닐라의 금빛 */
