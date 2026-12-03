@@ -127,3 +127,6 @@ body.tone-dark :is(header,#details,.position,#navigation,#product-controls){text
 }
 
 @media(prefers-reduced-motion:reduce){#details>*{animation:none!important}#background-canvas{filter:blur(22px)}}
+
+/* Mobile collection tabs keep their existing selected underline without an autofocus box. */
+@media(max-width:700px){#perfume-picker #category-tab:focus{outline:none;box-shadow:none}}
